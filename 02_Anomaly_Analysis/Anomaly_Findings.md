@@ -76,8 +76,7 @@ Average Charging Duration – City vs Time Slot
 
 Chennai's evening charging duration stands out against the corresponding time slots in the other cities. Values are in minutes.
 
-![Average Charging Duration – City vs Time Slot](../02_Anomaly_Analysis/Average%20Charging%20Duration%20%E2%80%93%20City%20vs%20Time%20Slot.png)
-**Chart interpretation:** Chennai shows a distinct increase in average charging duration during the evening. The other two cities remain around 41 minutes during the same period.
+![Average Charging Duration – City vs Time Slot](Average%20Charging%20Duration%20%E2%80%93%20City%20vs%20Time%20Slot.png)**Chart interpretation:** Chennai shows a distinct increase in average charging duration during the evening. The other two cities remain around 41 minutes during the same period.
 
 ## **5. Why This Anomaly Matters to EV Charging Operations**
 
