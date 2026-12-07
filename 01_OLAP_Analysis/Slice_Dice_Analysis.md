@@ -64,7 +64,7 @@ Charging Sessions by User Type and Time Slot
 
 Comparison of Subscriber and Pay-as-you-go session volumes.
 
-![alt text](<Charging Sessions by User Type and Time Slot.png>)
+![alt text](../Charging Sessions by User Type and Time Slot.png)
 ### **Observations**
 
 - Subscribers show the highest charging activity during the morning, with 522 sessions.
@@ -98,7 +98,7 @@ Average Charging Duration by User Type
 
 Comparison of mean charging time per session.
 
-![alt text](<Average Charging Duration by User Type.png>)
+![alt text](../Average Charging Duration by User Type.png)
 **Interpretation:** Pay-as-you-go customers have approximately 16.47% higher average charging duration than subscribers. This is consistent with their higher average energy consumption per session.
 
 # **PART B – OLAP DICE ANALYSIS**
@@ -202,7 +202,7 @@ Charging Sessions by City, Time Slot and Weather
 
 Session counts for all 36 combinations of city, time slot and weather.
 
-![alt text](<Charging Sessions by City, Time Slot and Weather.png>)
+![alt text](../Charging Sessions by City, Time Slot and Weather.png)
 
 ## **7. Identification of Unusual Patterns**
 

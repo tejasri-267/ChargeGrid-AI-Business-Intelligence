@@ -43,7 +43,7 @@ Total Charging Sessions by City
 
 Comparison of charging session volumes across three cities.
 
-![alt text](<Total Charging Sessions by City.png>)
+![alt text](../Total Charging Sessions by City.png)
 
 ### **Visualization 2: Average Charging Duration by City**
 
@@ -51,7 +51,7 @@ Average Charging Duration by City
 
 Average session duration measured in minutes.
 
-![alt text](<Average Charging Duration by City.png>)
+![alt text](../Average Charging Duration by City.png)
 ### **City-Wise Observations**
 
 1. Bengaluru records the highest number of charging sessions with **704 sessions**.
@@ -89,14 +89,14 @@ Total Charging Sessions by Month
 
 Monthly comparison of EV charging session volume.
 
-![alt text](<Total Charging Sessions by Month.png>)
+![alt text](../Total Charging Sessions by Month.png)
 ### **Visualization 4: Average Charging Duration by Month**
 
 Average Charging Duration by Month
 
 Monthly average charging duration in minutes.
 
-![alt text](<Average Charging Duration by Month.png>)
+![alt text](../Average Charging Duration by Month.png)
 ### **Month-Wise Observations**
 
 1. May records the highest number of charging sessions with **621 sessions**.

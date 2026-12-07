@@ -67,7 +67,7 @@ The dataset includes EV charging sessions from three cities:
 
 Distribution of charging sessions across the three cities.
 
-![alt text](chart-bar.png)
+![alt text](../chart-bar.png)
 
 ## **4. Total Number of Records**
 
