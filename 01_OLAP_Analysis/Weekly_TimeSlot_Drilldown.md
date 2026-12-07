@@ -58,14 +58,14 @@ Weekly Charging Sessions – Bengaluru
 
 Number of charging sessions recorded in each calendar week.
 
-![alt text](../Weekly Charging Sessions – Bengaluru.png)
+![Weekly Charging Sessions – Bengaluru](../Weekly%20Charging%20Sessions%20%E2%80%93%20Bengaluru.png)
 ### **Visualization 2: Weekly Average Charging Duration**
 
 Weekly Average Charging Duration – Bengaluru
 
 Average charging duration in minutes for each calendar week.
 
-![alt text](../Weekly Average Charging Duration – Bengaluru.png)
+![Weekly Average Charging Duration – Bengaluru](../Weekly%20Average%20Charging%20Duration%20%E2%80%93%20Bengaluru.png)
 ### **Weekly Observations**
 
 1. The highest number of charging sessions occurred during **June 22–28, with 71 sessions**.
@@ -96,7 +96,7 @@ Charging Sessions by Time Slot – Bengaluru
 
 Distribution of 704 charging sessions across four time slots.
 
-![alt text](../Charging Sessions by Time Slot – Bengaluru.png)
+![Charging Sessions by Time Slot – Bengaluru](../Charging%20Sessions%20by%20Time%20Slot%20%E2%80%93%20Bengaluru.png)
 
 ### **Busiest Time Slots**
 
@@ -149,7 +149,7 @@ Average Daily Charging Sessions – Bengaluru
 
 Normalizes weekday and weekend activity by the number of observed days.
 
-![alt text](../Average Daily Charging Sessions – Bengaluru.png)
+![Average Daily Charging Sessions – Bengaluru](../Average%20Daily%20Charging%20Sessions%20%E2%80%93%20Bengaluru.png)
 ### **Table 4: Time-Slot Distribution by Weekday and Weekend**
 
 | Time Slot | Weekday Sessions | Weekend Sessions |
@@ -166,8 +166,7 @@ Time-Slot Distribution: Weekday vs Weekend
 
 Percentage of each day type's sessions occurring in each time slot.
 
-![alt text](../Time-Slot Distribution- Weekday vs Weekend.png)
-### **Weekday and Weekend Observations**
+![Time-Slot Distribution - Weekday vs Weekend](../Time-Slot%20Distribution-%20Weekday%20vs%20Weekend.png)### **Weekday and Weekend Observations**
 
 1. Weekdays account for 454 sessions, compared with 250 weekend sessions.
 2. However, weekdays cover 64 days, whereas weekends cover only 26 days.
